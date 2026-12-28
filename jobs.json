@@ -1,43 +1,11 @@
 [
   {
-    "dedupeKey": "job:c6488fdf-efa0-4964-a7a3-1798dd2f5b6d",
-    "companyId": "company_4ae8cbd53871b54bd75d691dba393e7e",
-    "company": "Upwind Security",
-    "companyDomain": "upwind.io",
-    "role": "Site Reliability Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/c6488fdf-efa0-4964-a7a3-1798dd2f5b6d?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ac6488fdf-efa0-4964-a7a3-1798dd2f5b6d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "observability",
-      "OpenSearch",
-      "AWS",
-      "Kubernetes",
-      "Docker",
-      "SQL",
-      "MySQL",
-      "Azure"
-    ],
-    "posted": "2026-12-25T02:01:40.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:444929d0-8356-46a7-98aa-f14d5a0dea62",
-    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
-    "company": "Claroty",
-    "companyDomain": "claroty.com",
-    "role": "Senior QA Automation Engineer - US Public Sector [US Citizenship Required]",
-    "applyUrl": "https://www.landed.jobs/jobs/444929d0-8356-46a7-98aa-f14d5a0dea62?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A444929d0-8356-46a7-98aa-f14d5a0dea62",
+    "dedupeKey": "job:31bbb301-e8be-455c-a467-b243b6fb6aaf",
+    "companyId": "company_82bcf9f7dd53988a1cd71b62cbafa06f",
+    "company": "ClickHouse",
+    "companyDomain": "clickhouse.com",
+    "role": "Senior Cloud Platform Engineer - Control Plane",
+    "applyUrl": "https://www.landed.jobs/jobs/31bbb301-e8be-455c-a467-b243b6fb6aaf?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A31bbb301-e8be-455c-a467-b243b6fb6aaf",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -47,15 +15,89 @@
     "family": "software_engineering",
     "level": "senior",
     "skills": [
+      "observability",
       "Kubernetes",
-      "Docker",
-      "SQL"
+      "Docker"
     ],
-    "posted": "2026-12-24T22:20:42.000Z",
+    "posted": "2026-12-27T16:36:01.862Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Security 50",
-      "$3B valuation"
+      "TrueUp Hot 200",
+      "$15B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2f48a9f6-a9de-48ab-be52-a9be53fdd757",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior System Software Engineer - GPU Power Management",
+    "applyUrl": "https://www.landed.jobs/jobs/2f48a9f6-a9de-48ab-be52-a9be53fdd757?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2f48a9f6-a9de-48ab-be52-a9be53fdd757",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Santa Clara, CA",
+      "Austin, TX",
+      "Redmond, WA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:404db046-95c1-479e-a75e-8fe1d705218f",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Engineering Manager – EDA Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/404db046-95c1-479e-a75e-8fe1d705218f?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A404db046-95c1-479e-a75e-8fe1d705218f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Wa, Ghana",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c87444c2-a8cb-4140-a487-0a0d38649c5c",
+    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
+    "company": "Intuitive",
+    "companyDomain": "intuitive.com",
+    "role": "Sr Mgr, Employee Experience & AI Eng",
+    "applyUrl": "https://www.landed.jobs/jobs/c87444c2-a8cb-4140-a487-0a0d38649c5c?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ac87444c2-a8cb-4140-a487-0a0d38649c5c",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-26T20:11:42.248Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$13.7B valuation"
     ]
   },
   {
@@ -84,7 +126,99 @@
       "microservices",
       "CI/CD"
     ],
-    "posted": "2026-12-24T17:55:49.000Z",
+    "posted": "2026-12-26T19:43:16.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2b9a399f-23bf-4e10-b114-230a79cf52af",
+    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
+    "company": "Claroty",
+    "companyDomain": "claroty.com",
+    "role": "Senior Backend Engineer (Python) - US Public Sector [US Citizenship Required]",
+    "applyUrl": "https://www.landed.jobs/jobs/2b9a399f-23bf-4e10-b114-230a79cf52af?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2b9a399f-23bf-4e10-b114-230a79cf52af",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Go",
+      "microservices",
+      "REST APIs",
+      "event-driven backend components",
+      "Apache Kafka",
+      "React",
+      "AWS GovCloud",
+      "SQL"
+    ],
+    "posted": "2026-12-26T14:23:08.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:444929d0-8356-46a7-98aa-f14d5a0dea62",
+    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
+    "company": "Claroty",
+    "companyDomain": "claroty.com",
+    "role": "Senior QA Automation Engineer - US Public Sector [US Citizenship Required]",
+    "applyUrl": "https://www.landed.jobs/jobs/444929d0-8356-46a7-98aa-f14d5a0dea62?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A444929d0-8356-46a7-98aa-f14d5a0dea62",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Kubernetes",
+      "Docker",
+      "SQL"
+    ],
+    "posted": "2026-12-26T13:54:36.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c6488fdf-efa0-4964-a7a3-1798dd2f5b6d",
+    "companyId": "company_4ae8cbd53871b54bd75d691dba393e7e",
+    "company": "Upwind Security",
+    "companyDomain": "upwind.io",
+    "role": "Site Reliability Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c6488fdf-efa0-4964-a7a3-1798dd2f5b6d?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ac6488fdf-efa0-4964-a7a3-1798dd2f5b6d",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "observability",
+      "OpenSearch",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "SQL",
+      "MySQL",
+      "Azure"
+    ],
+    "posted": "2026-12-25T12:17:57.000Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Cloud Infra 50",
@@ -351,35 +485,6 @@
     ]
   },
   {
-    "dedupeKey": "job:2a579355-bcde-48d2-974e-90e8428bf276",
-    "companyId": "company_3f69683ca922f7f91ac095c65d7113b0",
-    "company": "Bilt",
-    "companyDomain": "bilt.com",
-    "role": "React Native Front End Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2a579355-bcde-48d2-974e-90e8428bf276?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2a579355-bcde-48d2-974e-90e8428bf276",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "React",
-      "React Native",
-      "Android Development",
-      "TypeScript",
-      "JavaScript"
-    ],
-    "posted": "2026-12-24T00:18:08.999Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$10.8B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:6e187a63-6923-4084-9092-99c4320af64e",
     "companyId": "company_9ad7eba1595b4d06fa6c04bf28ee9ebb",
     "company": "CHAOS Industries",
@@ -429,39 +534,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$632B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2b9a399f-23bf-4e10-b114-230a79cf52af",
-    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
-    "company": "Claroty",
-    "companyDomain": "claroty.com",
-    "role": "Senior Backend Engineer (Python) - US Public Sector [US Citizenship Required]",
-    "applyUrl": "https://www.landed.jobs/jobs/2b9a399f-23bf-4e10-b114-230a79cf52af?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2b9a399f-23bf-4e10-b114-230a79cf52af",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Go",
-      "microservices",
-      "REST APIs",
-      "event-driven backend components",
-      "Apache Kafka",
-      "React",
-      "AWS GovCloud",
-      "SQL"
-    ],
-    "posted": "2026-12-23T23:38:57.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$3B valuation"
     ]
   },
   {
@@ -1466,31 +1538,6 @@
     "companyBadges": [
       "TrueUp Security 50",
       "$22.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ba725567-7122-4943-818a-8b8ba7c7782e",
-    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
-    "company": "Intel",
-    "companyDomain": "intel.com",
-    "role": "GPU Software Development Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ba725567-7122-4943-818a-8b8ba7c7782e?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Aba725567-7122-4943-818a-8b8ba7c7782e",
-    "location": "Folsom, CA",
-    "locations": [
-      "Folsom, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-23T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$455B valuation"
     ]
   },
   {
@@ -2814,6 +2861,34 @@
     ]
   },
   {
+    "dedupeKey": "job:6425309a-8035-454f-8ab8-fd24dc96e4b4",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "IT Director, Cloud Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/6425309a-8035-454f-8ab8-fd24dc96e4b4?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A6425309a-8035-454f-8ab8-fd24dc96e4b4",
+    "location": "Milpitas, CA",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "director",
+    "skills": [
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "observability"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:647952e5-bccc-4dee-ba7a-9082e5cfb3ff",
     "companyId": "company_1411e994b70efbb47875c9e3174a2954",
     "company": "NVIDIA",
@@ -2831,35 +2906,6 @@
     "skills": [
       "LLM",
       "CI/CD"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:797765c8-5bf9-428a-b3fb-e2be4e975cd0",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Senior Engineer, Local AI - Agents and Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/797765c8-5bf9-428a-b3fb-e2be4e975cd0?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A797765c8-5bf9-428a-b3fb-e2be4e975cd0",
-    "location": "Santa Clara, CA · Redmond, WA",
-    "locations": [
-      "Santa Clara, CA",
-      "Redmond, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "LLM",
-      "vLLM",
-      "containerization"
     ],
     "posted": "2026-12-22T00:00:00.000Z",
     "companyTier": "A",
@@ -2986,144 +3032,346 @@
     ]
   },
   {
-    "dedupeKey": "job:c6191127-b3b0-4c5e-b7d6-82cd755be913",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Senior Build Systems and Infrastructure Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/c6191127-b3b0-4c5e-b7d6-82cd755be913?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ac6191127-b3b0-4c5e-b7d6-82cd755be913",
-    "location": "Santa Clara, CA +3",
+    "dedupeKey": "job:852df27d-536b-44b6-ae65-9682585d4ee6",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Principal Software Eng - SW Tech Lead (Hybrid)",
+    "applyUrl": "https://www.landed.jobs/jobs/852df27d-536b-44b6-ae65-9682585d4ee6?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A852df27d-536b-44b6-ae65-9682585d4ee6",
+    "location": "Hudson, NH",
     "locations": [
-      "Santa Clara, CA",
-      "Westford, MA",
-      "Austin, TX",
-      "Durham, NC"
+      "Hudson, NH"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "distributed systems"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "A",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-27T19:03:15.870Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:ddc3b3b6-c0b3-4b9a-81a0-0938e1bd2578",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Sr Principal Software Engineer (Advanced Threat Prevention)",
-    "applyUrl": "https://www.landed.jobs/jobs/ddc3b3b6-c0b3-4b9a-81a0-0938e1bd2578?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Addc3b3b6-c0b3-4b9a-81a0-0938e1bd2578",
-    "location": "Santa Clara, CA",
+    "dedupeKey": "job:dd8d5875-e089-46ca-8954-f825d77bf119",
+    "companyId": "company_5fbd59d8e9c61ae85dcdb87de5c0edd3",
+    "company": "Clear Labs",
+    "companyDomain": "clearlabs.com",
+    "role": "Engineering Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/dd8d5875-e089-46ca-8954-f825d77bf119?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Add8d5875-e089-46ca-8954-f825d77bf119",
+    "location": "New York City, NY",
     "locations": [
-      "Santa Clara, CA"
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
     "family": "software_engineering",
-    "level": "principal",
+    "level": "intern",
     "skills": [
       "Python",
-      "agentic workflows",
-      "Kubernetes"
+      "TypeScript",
+      "JavaScript",
+      "Java",
+      "React"
     ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-27T04:17:15.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:57558233-5d44-462c-adf0-a5eb815d0271",
-    "companyId": "company_5f3ed25a8fbe17e0ec38fb3fc85bf8e5",
-    "company": "Waymo",
-    "companyDomain": "waymo.com",
-    "role": "Software Engineer, Motion Control",
-    "applyUrl": "https://www.landed.jobs/jobs/57558233-5d44-462c-adf0-a5eb815d0271?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A57558233-5d44-462c-adf0-a5eb815d0271",
-    "location": "Mountain View, CA",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "C++"
-    ],
-    "posted": "2026-12-21T23:59:36.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$126B valuation",
       "Series D"
     ]
   },
   {
-    "dedupeKey": "job:3edbbab6-9608-46be-b89c-de2b7ca073b9",
-    "companyId": "company_067a3ff791863417522f914224a554a8",
-    "company": "Cloudflare",
-    "companyDomain": "cloudflare.com",
-    "role": "Principal Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/3edbbab6-9608-46be-b89c-de2b7ca073b9?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A3edbbab6-9608-46be-b89c-de2b7ca073b9",
-    "location": "Atlanta, GA +7",
+    "dedupeKey": "job:43ac11a7-1d61-428f-a2e2-010f471a4ce8",
+    "companyId": "company_7505a4e1b0157a83a8154a701374352c",
+    "company": "Q2 Holdings",
+    "companyDomain": "q2.com",
+    "role": "Senior Software Engineer in Test",
+    "applyUrl": "https://www.landed.jobs/jobs/43ac11a7-1d61-428f-a2e2-010f471a4ce8?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A43ac11a7-1d61-428f-a2e2-010f471a4ce8",
+    "location": "Austin, TX",
     "locations": [
-      "Atlanta, GA",
-      "Austin, TX",
-      "Denver, CO",
-      "New York City, NY",
-      "San Francisco, CA",
-      "Seattle, WA",
-      "Toronto, Canada",
-      "Washington, D.C., DC"
+      "Austin, TX"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "software_engineering",
-    "level": "principal",
+    "level": "senior",
     "skills": [
-      "Product Strategy",
-      "observability",
-      "AWS",
-      "Azure"
+      "Python",
+      "JS"
     ],
-    "posted": "2026-12-21T23:36:47.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Remote 200",
-      "$99B valuation"
+      "$3.8B valuation",
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:230829a1-ffb1-4da0-8ca6-703fc3563365",
-    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
-    "company": "Intuitive",
-    "companyDomain": "intuitive.com",
-    "role": "Sr. Systems Software Verification Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/230829a1-ffb1-4da0-8ca6-703fc3563365?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A230829a1-ffb1-4da0-8ca6-703fc3563365",
-    "location": "Sunnyvale, CA",
+    "dedupeKey": "job:7aecc7e2-2010-49e5-a949-9d6423d3cf0d",
+    "companyId": "company_7505a4e1b0157a83a8154a701374352c",
+    "company": "Q2 Holdings",
+    "companyDomain": "q2.com",
+    "role": "Senior Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/7aecc7e2-2010-49e5-a949-9d6423d3cf0d?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A7aecc7e2-2010-49e5-a949-9d6423d3cf0d",
+    "location": "Austin, TX",
     "locations": [
-      "Sunnyvale, CA"
+      "Austin, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "React",
+      "Vue",
+      "Angular",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:2fe9585e-ea4c-4f4a-bcb3-cf145d0aab99",
+    "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
+    "company": "Varda Space Industries",
+    "companyDomain": "varda.com",
+    "role": "Senior Mission Software Engineer, Spacecraft Re-Entry Vehicles",
+    "applyUrl": "https://www.landed.jobs/jobs/2fe9585e-ea4c-4f4a-bcb3-cf145d0aab99?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2fe9585e-ea4c-4f4a-bcb3-cf145d0aab99",
+    "location": "El Segundo, CA",
+    "locations": [
+      "El Segundo, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "software_engineering",
     "level": "senior",
     "skills": [
+      "CI/CD",
+      "observability",
       "Python",
-      "JavaScript"
+      "Kubernetes",
+      "Docker",
+      "C++"
     ],
-    "posted": "2026-12-21T23:34:35.113Z",
-    "companyTier": "A",
+    "posted": "2026-12-26T21:42:14.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$13.7B valuation"
+      "$500M valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:a756b080-c489-444d-a155-3e491f3ce19b",
+    "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
+    "company": "Varda Space Industries",
+    "companyDomain": "varda.com",
+    "role": "Senior Flight Software Engineer, Spacecraft Re-Entry Vehicles",
+    "applyUrl": "https://www.landed.jobs/jobs/a756b080-c489-444d-a155-3e491f3ce19b?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Aa756b080-c489-444d-a155-3e491f3ce19b",
+    "location": "El Segundo, CA",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "C++",
+      "Python",
+      "Rust"
+    ],
+    "posted": "2026-12-26T21:38:43.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$500M valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:07b570ca-96f0-4cb3-8f57-bc98ebc8119e",
+    "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
+    "company": "Varda Space Industries",
+    "companyDomain": "varda.com",
+    "role": "Senior Embedded Software Engineer, Spacecraft Re-Entry Vehicles",
+    "applyUrl": "https://www.landed.jobs/jobs/07b570ca-96f0-4cb3-8f57-bc98ebc8119e?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A07b570ca-96f0-4cb3-8f57-bc98ebc8119e",
+    "location": "El Segundo, CA",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "C++",
+      "Python",
+      "Rust"
+    ],
+    "posted": "2026-12-26T21:36:33.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$500M valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:fe3b9796-d1f9-414a-b086-7378fa1d7d43",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Senior ServiceNow Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/fe3b9796-d1f9-414a-b086-7378fa1d7d43?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Afe3b9796-d1f9-414a-b086-7378fa1d7d43",
+    "location": "Sterling, VA",
+    "locations": [
+      "Sterling, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Terraform",
+      "Jenkins",
+      "Grafana",
+      "Tableau"
+    ],
+    "posted": "2026-12-26T18:08:47.569Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:45257941-0b51-4fa3-8a8c-11236d5ecc75",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Senior Engineer - Advanced Test Software",
+    "applyUrl": "https://www.landed.jobs/jobs/45257941-0b51-4fa3-8a8c-11236d5ecc75?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A45257941-0b51-4fa3-8a8c-11236d5ecc75",
+    "location": "Westminster, CO",
+    "locations": [
+      "Westminster, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Docker",
+      "Podman",
+      "CI/CD pipeline development",
+      "Python",
+      "UART",
+      "GPIB",
+      "DAQmx",
+      "RIO",
+      "TCP-IP",
+      "USB",
+      "LabVIEW",
+      "Matlab and Simulink"
+    ],
+    "posted": "2026-12-26T18:08:47.568Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7e450c79-4675-44c5-95d8-744194759e40",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Principal Embedded Software Engineer (Safety Critical & Cybersecurity)",
+    "applyUrl": "https://www.landed.jobs/jobs/7e450c79-4675-44c5-95d8-744194759e40?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A7e450c79-4675-44c5-95d8-744194759e40",
+    "location": "Endicott, NY",
+    "locations": [
+      "Endicott, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "C/C++",
+      "Python",
+      "assembly language",
+      "RTOS environments such as Green Hills Integrity, VxWorks, LynxOS, or bare‑metal implementations",
+      "device drivers and board support packages",
+      "secure boot, cryptographic accelerators, TEEs, TPMs, or HSMs",
+      "RMF, DO‑326A, or ISO‑21434",
+      "multi‑core processing hardware and ARM-based architectures"
+    ],
+    "posted": "2026-12-26T18:08:47.568Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:b47ef0e4-7ebd-4b50-b718-c38d4aec833d",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Cloud Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/b47ef0e4-7ebd-4b50-b718-c38d4aec833d?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ab47ef0e4-7ebd-4b50-b718-c38d4aec833d",
+    "location": "Sterling, VA",
+    "locations": [
+      "Sterling, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Virtualization experience (VDI & VMWare)",
+      "Cloud experience (AWS, Azure, Google, Oracle, IBM)"
+    ],
+    "posted": "2026-12-26T18:08:47.488Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d53da1a8-ea0c-47e8-8082-51404e3ea80c",
+    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
+    "company": "Workday",
+    "companyDomain": "workday.com",
+    "role": "Software Development Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d53da1a8-ea0c-47e8-8082-51404e3ea80c?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ad53da1a8-ea0c-47e8-8082-51404e3ea80c",
+    "location": "Pleasanton, CA",
+    "locations": [
+      "Pleasanton, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "GoLang",
+      "Java/C++",
+      "Datadog",
+      "New Relic",
+      "OpenTelemetry",
+      "pprof",
+      "CloudWatch",
+      "Jenkins",
+      "Helm"
+    ],
+    "posted": "2026-12-26T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$39.6B valuation",
+      "Public"
     ]
   },
   {
@@ -3290,6 +3538,32 @@
     "posted": "2026-12-24T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:92f4a92b-0e73-44e7-819b-3e2911269dc9",
+    "companyId": "company_4bafd6112b6dd866fe7ab931ec80e743",
+    "company": "SS&C",
+    "companyDomain": "ssctech.com",
+    "role": "PA2027Q1JB001 -Sr. Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/92f4a92b-0e73-44e7-819b-3e2911269dc9?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A92f4a92b-0e73-44e7-819b-3e2911269dc9",
+    "location": "Kansas City, MO",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "CI/CD"
+    ],
+    "posted": "2026-12-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.1B valuation",
       "Public"
     ]
   },
@@ -3622,29 +3896,6 @@
     ]
   },
   {
-    "dedupeKey": "job:f838cb4d-6494-4cf1-9b1f-0e8f8be27fbb",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Engineer II – Space Vehicle Networking",
-    "applyUrl": "https://www.landed.jobs/jobs/f838cb4d-6494-4cf1-9b1f-0e8f8be27fbb?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Af838cb4d-6494-4cf1-9b1f-0e8f8be27fbb",
-    "location": "Boulder, CO · Broomfield, CO",
-    "locations": [
-      "Boulder, CO",
-      "Broomfield, CO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-23T21:04:26.249Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:5bcdf668-e411-4cf5-87a8-f016034c6840",
     "companyId": "company_cbda575be3b47ecf1820206aad09399b",
     "company": "Braze",
@@ -3812,28 +4063,6 @@
     ]
   },
   {
-    "dedupeKey": "job:864b842e-30c5-4e5d-aa4b-3e3e12bd266a",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "IT Systems Administrator II",
-    "applyUrl": "https://www.landed.jobs/jobs/864b842e-30c5-4e5d-aa4b-3e3e12bd266a?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A864b842e-30c5-4e5d-aa4b-3e3e12bd266a",
-    "location": "Hudson, NH",
-    "locations": [
-      "Hudson, NH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-23T19:07:01.771Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:f0a769fa-64f7-40cf-a9ca-d8be1e5ed396",
     "companyId": "company_7ac816b55305ab00eed55989bd984bfd",
     "company": "Pinecone",
@@ -3890,28 +4119,6 @@
     "companyBadges": [
       "$1.5B valuation",
       "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:97eff34d-75f5-4973-84c0-71745b240664",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Navy ACNT",
-    "applyUrl": "https://www.landed.jobs/jobs/97eff34d-75f5-4973-84c0-71745b240664?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A97eff34d-75f5-4973-84c0-71745b240664",
-    "location": "Wallops Island, Virginia, United States",
-    "locations": [
-      "Wallops Island, Virginia, United States"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-23T18:04:52.094Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   },
   {
@@ -4179,50 +4386,6 @@
     "companyBadges": [
       "$4.5B valuation",
       "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:5f68d3e8-42cb-4c2b-8ab2-5d18ef9ca4ff",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Software Developer (Expert)",
-    "applyUrl": "https://www.landed.jobs/jobs/5f68d3e8-42cb-4c2b-8ab2-5d18ef9ca4ff?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A5f68d3e8-42cb-4c2b-8ab2-5d18ef9ca4ff",
-    "location": "Herndon, VA",
-    "locations": [
-      "Herndon, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-23T15:07:50.757Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:992cff1c-a72a-407b-92f1-56eed15d645f",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Senior Software Engineer – Production Support (APKWS)",
-    "applyUrl": "https://www.landed.jobs/jobs/992cff1c-a72a-407b-92f1-56eed15d645f?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A992cff1c-a72a-407b-92f1-56eed15d645f",
-    "location": "Hudson, NH",
-    "locations": [
-      "Hudson, NH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-23T15:07:50.757Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   },
   {
@@ -4578,34 +4741,6 @@
     ]
   },
   {
-    "dedupeKey": "job:4b07d7de-91b9-4ffa-b4d2-478fbf065aa4",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Database Reliability Engineer (ElasticSearch/OpenSearch)",
-    "applyUrl": "https://www.landed.jobs/jobs/4b07d7de-91b9-4ffa-b4d2-478fbf065aa4?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A4b07d7de-91b9-4ffa-b4d2-478fbf065aa4",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "ElasticSearch",
-      "Terraform",
-      "AWS",
-      "Python",
-      "Go"
-    ],
-    "posted": "2026-12-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:517342a5-c72b-432f-99bf-c439b99efb6d",
     "companyId": "company_afeaace04b48c29218ee873b4fecc677",
     "company": "Booz Allen Hamilton",
@@ -4726,35 +4861,6 @@
     ]
   },
   {
-    "dedupeKey": "job:61cefe18-1618-4fd7-92b1-4e0cc84d83fd",
-    "companyId": "company_e41a97aa99e291b0a2e219a8605cd8ca",
-    "company": "Genesys",
-    "companyDomain": "genesys.com",
-    "role": "Front End Software Engineer - Developer Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/61cefe18-1618-4fd7-92b1-4e0cc84d83fd?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A61cefe18-1618-4fd7-92b1-4e0cc84d83fd",
-    "location": "Indianapolis, IN",
-    "locations": [
-      "Indianapolis, IN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "AWS",
-      "CI/CD",
-      "observability",
-      "TypeScript",
-      "JavaScript",
-      "microservices"
-    ],
-    "posted": "2026-12-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$20B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:7df398cb-1cf4-4923-9dcb-c9b69e74126a",
     "companyId": "company_d91d895a1410bab62944c6f4336ac218",
     "company": "Snap",
@@ -4783,6 +4889,34 @@
     "companyTier": "B",
     "companyBadges": [
       "$7.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7fc8b114-b890-4f7a-a17a-a2c6434407d2",
+    "companyId": "company_d2df6e8a4ab3e118a8777b97ade0ba94",
+    "company": "Mastercard",
+    "companyDomain": "mastercard.com",
+    "role": "Senior Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/7fc8b114-b890-4f7a-a17a-a2c6434407d2?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A7fc8b114-b890-4f7a-a17a-a2c6434407d2",
+    "location": "O'Fallon, MO",
+    "locations": [
+      "O'Fallon, MO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Java and Spring Boot",
+      "REST APIs",
+      "AWS, Kubernetes, containerized architectures",
+      "CI/CD pipelines and Infrastructure as Code (Terraform, CloudFormation)",
+      "observability platforms (e.g., Splunk or equivalent)"
+    ],
+    "posted": "2026-12-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -5143,6 +5277,33 @@
     ]
   },
   {
+    "dedupeKey": "job:cf8695d7-82ea-4125-a5e9-11217909fa40",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Senior Site Reliability Engineer, Production Engineer - ThousandEyes(Hybrid)",
+    "applyUrl": "https://www.landed.jobs/jobs/cf8695d7-82ea-4125-a5e9-11217909fa40?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Acf8695d7-82ea-4125-a5e9-11217909fa40",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Kubernetes",
+      "distributed systems",
+      "Prometheus"
+    ],
+    "posted": "2026-12-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:d2400c78-c076-4e84-99b0-7c1958ab5dbc",
     "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
     "company": "Capital One",
@@ -5451,90 +5612,6 @@
     "companyBadges": [
       "$700M valuation",
       "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:fade34ab-554f-4fdf-bff6-f966ac93bd1d",
-    "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
-    "company": "Varda Space Industries",
-    "companyDomain": "varda.com",
-    "role": "Senior Space Mission Software Engineer, Re-Entry Vehicles",
-    "applyUrl": "https://www.landed.jobs/jobs/fade34ab-554f-4fdf-bff6-f966ac93bd1d?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Afade34ab-554f-4fdf-bff6-f966ac93bd1d",
-    "location": "El Segundo, CA",
-    "locations": [
-      "El Segundo, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "CI/CD",
-      "observability",
-      "Python",
-      "Kubernetes",
-      "Docker",
-      "C++"
-    ],
-    "posted": "2026-12-22T20:38:56.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$500M valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:351b58d3-cb9b-4945-acc1-fac3266a9582",
-    "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
-    "company": "Varda Space Industries",
-    "companyDomain": "varda.com",
-    "role": "Senior Space Flight Software Engineer, Re-Entry Vehicles",
-    "applyUrl": "https://www.landed.jobs/jobs/351b58d3-cb9b-4945-acc1-fac3266a9582?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A351b58d3-cb9b-4945-acc1-fac3266a9582",
-    "location": "El Segundo, CA",
-    "locations": [
-      "El Segundo, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "C++",
-      "Python",
-      "Rust"
-    ],
-    "posted": "2026-12-22T20:37:48.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$500M valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:4b12944f-0c89-4f15-9b77-41eae9e344ec",
-    "companyId": "company_d053a52470e71086531f20bbe8d8af5a",
-    "company": "Varda Space Industries",
-    "companyDomain": "varda.com",
-    "role": "Senior Space Embedded Software Engineer, Re-Entry Vehicles",
-    "applyUrl": "https://www.landed.jobs/jobs/4b12944f-0c89-4f15-9b77-41eae9e344ec?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A4b12944f-0c89-4f15-9b77-41eae9e344ec",
-    "location": "El Segundo, CA",
-    "locations": [
-      "El Segundo, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "C++",
-      "Python",
-      "Rust"
-    ],
-    "posted": "2026-12-22T20:36:35.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$500M valuation",
-      "Series C"
     ]
   },
   {
@@ -6285,12 +6362,12 @@
     ]
   },
   {
-    "dedupeKey": "job:3d6fefe1-2e37-40c1-865c-505f4b78600e",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Senior Software Engineer, AI Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/3d6fefe1-2e37-40c1-865c-505f4b78600e?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A3d6fefe1-2e37-40c1-865c-505f4b78600e",
+    "dedupeKey": "job:320a8b93-36d6-4838-aeb7-de48b68ca244",
+    "companyId": "company_a0752335a5f22371a3fc1c216c2184ca",
+    "company": "Lumentum",
+    "companyDomain": "lumentum.com",
+    "role": "Internship - SW Developer Support - Program Management Office",
+    "applyUrl": "https://www.landed.jobs/jobs/320a8b93-36d6-4838-aeb7-de48b68ca244?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A320a8b93-36d6-4838-aeb7-de48b68ca244",
     "location": "San Jose, CA",
     "locations": [
       "San Jose, CA"
@@ -6298,15 +6375,38 @@
     "remote": "",
     "region": "us",
     "family": "software_engineering",
-    "level": "senior",
+    "level": "intern",
     "skills": [
-      "AI agents",
-      "observability",
-      "distributed systems",
-      "LLM",
-      "Python",
-      "API design",
-      "React"
+      "REST APIs",
+      "TypeScript",
+      "JavaScript",
+      "C#"
+    ],
+    "posted": "2026-12-22T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$55.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:3da940a7-a69e-48a7-a058-79978a831d36",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Software Solutions Engineer II (Full Time) - United States",
+    "applyUrl": "https://www.landed.jobs/jobs/3da940a7-a69e-48a7-a058-79978a831d36?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A3da940a7-a69e-48a7-a058-79978a831d36",
+    "location": "San Jose, CA · Milpitas, CA",
+    "locations": [
+      "San Jose, CA",
+      "Milpitas, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Python"
     ],
     "posted": "2026-12-22T00:00:00.000Z",
     "companyTier": "B",
@@ -6819,163 +6919,86 @@
     ]
   },
   {
-    "dedupeKey": "job:d3e1b18f-18c6-4cf8-b146-33d2f84ce6ba",
-    "companyId": "company_992d1a79175ca5982791851856f0bdb5",
-    "company": "DXC Technology",
-    "companyDomain": "dxc.com",
-    "role": "Senior Full-Stack Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d3e1b18f-18c6-4cf8-b146-33d2f84ce6ba?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ad3e1b18f-18c6-4cf8-b146-33d2f84ce6ba",
-    "location": "New Orleans, LA",
+    "dedupeKey": "job:32fad309-f709-4252-b8a9-105b540d4fcd",
+    "companyId": "company_73b7cab9513a3b3a58ad8d468e2f485b",
+    "company": "Select Minds",
+    "companyDomain": "selectmindsllc.com",
+    "role": "Senior Middleware Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/32fad309-f709-4252-b8a9-105b540d4fcd?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A32fad309-f709-4252-b8a9-105b540d4fcd",
+    "location": "Livonia, MI",
     "locations": [
-      "New Orleans, LA"
+      "Livonia, MI"
     ],
     "remote": "",
     "region": "us",
     "family": "software_engineering",
     "level": "senior",
     "skills": [
-      "js",
+      "CI/CD",
       "Java",
-      "React",
-      "Angular",
-      "TypeScript",
-      "GraphQL",
-      "PostgreSQL",
-      "MongoDB",
-      "Azure",
-      "CI/CD",
-      "AWS",
-      "Kubernetes"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d8d2bd86-6c05-482d-a906-74ea2faf34c1",
-    "companyId": "company_44fa6b50c755aac9f8df7257aaa72246",
-    "company": "Samsung",
-    "companyDomain": "samsung.com",
-    "role": "Senior Staff Engineer, GPU RTL Firmware",
-    "applyUrl": "https://www.landed.jobs/jobs/d8d2bd86-6c05-482d-a906-74ea2faf34c1?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ad8d2bd86-6c05-482d-a906-74ea2faf34c1",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.2T valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:da5057d5-e107-4dd2-9068-c59f61880f64",
-    "companyId": "company_992d1a79175ca5982791851856f0bdb5",
-    "company": "DXC Technology",
-    "companyDomain": "dxc.com",
-    "role": "Senior Back-End Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/da5057d5-e107-4dd2-9068-c59f61880f64?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ada5057d5-e107-4dd2-9068-c59f61880f64",
-    "location": "New Orleans, LA",
-    "locations": [
-      "New Orleans, LA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
       "Python",
-      "js",
-      "observability",
-      "GraphQL",
-      "microservices",
-      "Docker",
-      "CI/CD",
-      "AWS",
-      "Azure",
-      "Terraform",
-      "Kafka",
-      "Kubernetes"
+      "Kubernetes",
+      "containers",
+      "microservices"
     ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.8B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-28T03:03:07.007Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:dd34feef-b69b-49e9-8d8e-5e7cd3ba9575",
-    "companyId": "company_992d1a79175ca5982791851856f0bdb5",
-    "company": "DXC Technology",
-    "companyDomain": "dxc.com",
-    "role": "Service Delivery and Technical Lead (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/dd34feef-b69b-49e9-8d8e-5e7cd3ba9575?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Add34feef-b69b-49e9-8d8e-5e7cd3ba9575",
-    "location": "Newark, NJ",
+    "dedupeKey": "job:44ae6569-d6bc-4688-9da9-5bf2debd21bd",
+    "companyId": "company_0e72c08d870e4d4962baa6efcebc1a28",
+    "company": "Smithfield Foods",
+    "companyDomain": "smithfieldfoods.com",
+    "role": "Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/44ae6569-d6bc-4688-9da9-5bf2debd21bd?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A44ae6569-d6bc-4688-9da9-5bf2debd21bd",
+    "location": "Warsaw, NC",
     "locations": [
-      "Newark, NJ"
+      "Warsaw, NC"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Power BI",
-      "AWS"
-    ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.8B valuation",
-      "Public"
-    ]
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-28T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:e4230ca4-4221-4466-b2bf-514010019544",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Sr Software Engineer, Venmo Risk",
-    "applyUrl": "https://www.landed.jobs/jobs/e4230ca4-4221-4466-b2bf-514010019544?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ae4230ca4-4221-4466-b2bf-514010019544",
-    "location": "San Jose, CA",
+    "dedupeKey": "job:6e7bc144-d294-48a2-acca-e160ebe99ede",
+    "companyId": "company_d76685fa62796e90b860c5186cc903c4",
+    "company": "College Board",
+    "companyDomain": "collegeboard.org",
+    "role": "Senior Full Stack Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/6e7bc144-d294-48a2-acca-e160ebe99ede?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A6e7bc144-d294-48a2-acca-e160ebe99ede",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "San Jose, CA"
+      "US"
     ],
-    "remote": "hybrid",
-    "region": "us",
+    "remote": "remote",
+    "region": "remote",
     "family": "software_engineering",
     "level": "senior",
     "skills": [
-      "MySQL",
-      "API design",
-      "Google Cloud",
-      "continuous integration",
-      "observability",
-      "Kafka"
+      "TypeScript",
+      "js",
+      "React",
+      "AWS",
+      "infrastructure as code",
+      "OpenSearch"
     ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-28T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:f4330c33-f25b-4a72-8e79-279e91cfebcb",
-    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
-    "company": "FIS",
-    "companyDomain": "fisglobal.com",
-    "role": "Production Operations Associate II - Quality II",
-    "applyUrl": "https://www.landed.jobs/jobs/f4330c33-f25b-4a72-8e79-279e91cfebcb?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Af4330c33-f25b-4a72-8e79-279e91cfebcb",
+    "dedupeKey": "job:a14d179e-9413-4949-944d-abdf3cf3e191",
+    "companyId": "company_da1d4f09ee16eaf5242e615bbf237ad1",
+    "company": "The Atlantic",
+    "companyDomain": "theatlantic.com",
+    "role": "Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/a14d179e-9413-4949-944d-abdf3cf3e191?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Aa14d179e-9413-4949-944d-abdf3cf3e191",
     "location": "US",
     "locations": [
       "US"
@@ -6983,85 +7006,268 @@
     "remote": "",
     "region": "us",
     "family": "software_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$19.3B valuation",
-      "Public"
-    ]
+    "level": "",
+    "skills": [
+      "observability",
+      "CI/CD"
+    ],
+    "posted": "2026-12-28T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:f669ac16-7c9f-4f8a-9fda-502abd4bafce",
-    "companyId": "company_6740a0e6dd230350eae2c785d4105c9c",
-    "company": "ITW",
-    "companyDomain": "itw.com",
-    "role": "Software Development Intern- Summer 2027",
-    "applyUrl": "https://www.landed.jobs/jobs/f669ac16-7c9f-4f8a-9fda-502abd4bafce?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Af669ac16-7c9f-4f8a-9fda-502abd4bafce",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:0f59d25e-db9a-4401-b683-b9e7b4bdcb9f",
+    "companyId": "company_3547592d3e2a682c5431d5fe652a0481",
+    "company": "Crux AI",
+    "companyDomain": "crux.ai",
+    "role": "Senior Staff Software Engineer, Networking",
+    "applyUrl": "https://www.landed.jobs/jobs/0f59d25e-db9a-4401-b683-b9e7b4bdcb9f?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A0f59d25e-db9a-4401-b683-b9e7b4bdcb9f",
+    "location": "Palo Alto, CA",
     "locations": [
-      "Florida, NY",
-      "Connecticut, CT",
-      "District of Columbia, DC",
-      "Delaware, OH",
-      "Georgia",
-      "Louisiana, MO",
-      "Massachusetts, MA",
-      "US",
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-27T19:42:01.554Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5155c285-fe6b-400c-9927-1dd5f1a2b88c",
+    "companyId": "company_3547592d3e2a682c5431d5fe652a0481",
+    "company": "Crux AI",
+    "companyDomain": "crux.ai",
+    "role": "Staff Software Engineer, Networking",
+    "applyUrl": "https://www.landed.jobs/jobs/5155c285-fe6b-400c-9927-1dd5f1a2b88c?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A5155c285-fe6b-400c-9927-1dd5f1a2b88c",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-27T19:37:29.465Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f30de69c-49d1-427c-bd35-08d6105e0ab5",
+    "companyId": "company_f1efd3844fd7b632deddc73e39905b10",
+    "company": "The New York Times",
+    "companyDomain": "nytimes.com",
+    "role": "iOS Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f30de69c-49d1-427c-bd35-08d6105e0ab5?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Af30de69c-49d1-427c-bd35-08d6105e0ab5",
+    "location": "New York City, NY",
+    "locations": [
       "New York City, NY"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "hybrid",
+    "region": "us",
     "family": "software_engineering",
-    "level": "intern",
+    "level": "mid",
     "skills": [
-      "Angular",
-      "microservices"
+      "Swift"
     ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-27T19:11:28.000Z",
+    "companyTier": "C",
     "companyBadges": [
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:f7d5a407-6e84-404b-80e4-bcb380849ddf",
-    "companyId": "company_d91d895a1410bab62944c6f4336ac218",
-    "company": "Snap",
-    "companyDomain": "snap.com",
-    "role": "Embedded Software Engineer, Device Security, Level 3",
-    "applyUrl": "https://www.landed.jobs/jobs/f7d5a407-6e84-404b-80e4-bcb380849ddf?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Af7d5a407-6e84-404b-80e4-bcb380849ddf",
-    "location": "San Diego, CA · Los Angeles, CA",
+    "dedupeKey": "job:bf473f29-b69b-448e-8ee1-c36f71744c70",
+    "companyId": "company_37b380c287554159084e3239b8c98c65",
+    "company": "AnaVation",
+    "companyDomain": "anavationllc.com",
+    "role": "Infrastructure & Cloud Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bf473f29-b69b-448e-8ee1-c36f71744c70?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Abf473f29-b69b-448e-8ee1-c36f71744c70",
+    "location": "Chantilly, VA",
     "locations": [
-      "San Diego, CA",
-      "Los Angeles, CA"
+      "Chantilly, VA"
     ],
     "remote": "",
     "region": "us",
     "family": "software_engineering",
     "level": "senior",
     "skills": [
-      "threat modeling",
-      "Rust"
+      "Azure"
     ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-27T17:47:27.066Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c9afa9ff-5d33-4edd-bd95-73c952f92e70",
+    "companyId": "company_aec790d28b44b488900f101e00888d2d",
+    "company": "Interactive Brokers",
+    "companyDomain": "interactivebrokers.co.uk",
+    "role": "Sr Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c9afa9ff-5d33-4edd-bd95-73c952f92e70?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ac9afa9ff-5d33-4edd-bd95-73c952f92e70",
+    "location": "Greenwich, CT",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Java"
+    ],
+    "posted": "2026-12-27T05:00:00.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$7.9B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:f928104b-4b43-42e1-ab4d-0f532142d653",
-    "companyId": "company_bd94952bdd12c078bebf458f20ef827e",
-    "company": "Gilead",
-    "companyDomain": "gilead.com",
-    "role": "Manager, IT Engineering - Technical Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/f928104b-4b43-42e1-ab4d-0f532142d653?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Af928104b-4b43-42e1-ab4d-0f532142d653",
-    "location": "Foster City, CA",
+    "dedupeKey": "job:191e73ba-01c7-472f-bab6-195b85e66150",
+    "companyId": "company_1b95a8fd41d59275e167d58135e435f8",
+    "company": "Jupiter Medical Center",
+    "companyDomain": "jupitermed.com",
+    "role": "Unified Communication Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/191e73ba-01c7-472f-bab6-195b85e66150?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A191e73ba-01c7-472f-bab6-195b85e66150",
+    "location": "US",
     "locations": [
-      "Foster City, CA"
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8d2591e2-7396-4d37-bbf1-522dedd8f487",
+    "companyId": "company_7c4eb0dcbfc9fb99f5b1aa8244dc5828",
+    "company": "The RealReal",
+    "companyDomain": "therealreal.com",
+    "role": "Salesforce Administrator",
+    "applyUrl": "https://www.landed.jobs/jobs/8d2591e2-7396-4d37-bbf1-522dedd8f487?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A8d2591e2-7396-4d37-bbf1-522dedd8f487",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "California, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Salesforce"
+    ],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$1.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:95ada78b-dd0f-47a9-961f-193cb038418a",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Systems Administrator Senior (VDI) – TS/SCI Required",
+    "applyUrl": "https://www.landed.jobs/jobs/95ada78b-dd0f-47a9-961f-193cb038418a?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A95ada78b-dd0f-47a9-961f-193cb038418a",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d326827b-5a9a-46b4-9301-c048a23cdb73",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "NCIS Business Objects Administrator | Active TS/SCI clearance",
+    "applyUrl": "https://www.landed.jobs/jobs/d326827b-5a9a-46b4-9301-c048a23cdb73?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ad326827b-5a9a-46b4-9301-c048a23cdb73",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-27T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:81508b37-721f-4e05-9d72-206cccf78e99",
+    "companyId": "company_2a4f6fc48ab493595d1a712e12fb5ead",
+    "company": "Weave",
+    "companyDomain": "weave.in",
+    "role": "Staff Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/81508b37-721f-4e05-9d72-206cccf78e99?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A81508b37-721f-4e05-9d72-206cccf78e99",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-26T22:31:52.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:abd0ec5e-7eee-4f39-ba2b-0f303481b3d5",
+    "companyId": "company_2a4f6fc48ab493595d1a712e12fb5ead",
+    "company": "Weave",
+    "companyDomain": "weave.in",
+    "role": "Senior Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/abd0ec5e-7eee-4f39-ba2b-0f303481b3d5?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Aabd0ec5e-7eee-4f39-ba2b-0f303481b3d5",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-26T22:31:49.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d752a6bb-5753-4223-8297-e88caf82c692",
+    "companyId": "company_1a9cd2566a7a8d3cf158e4ab54f13588",
+    "company": "Zenity",
+    "companyDomain": "zenity.io",
+    "role": "Sr. Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d752a6bb-5753-4223-8297-e88caf82c692?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ad752a6bb-5753-4223-8297-e88caf82c692",
+    "location": "US",
+    "locations": [
+      "US"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -7069,48 +7275,135 @@
     "level": "senior",
     "skills": [
       "Python",
-      "Java",
       "C#",
-      "AWS"
+      "Java",
+      "Go",
+      "TypeScript",
+      "JavaScript",
+      "AWS",
+      "Azure",
+      "GCP",
+      "AI coding agents"
     ],
-    "posted": "2026-12-22T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-26T20:36:48.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "Public"
+      "Series C"
     ]
   },
   {
-    "dedupeKey": "job:fe7ab428-67df-45f1-9658-a5e17a2a20b1",
-    "companyId": "company_ec499c62eca828454efdaf3b6b75c88c",
-    "company": "Rocket Lab",
-    "companyDomain": "rocketlabusa.com",
-    "role": "Senior IT Network Engineer I",
-    "applyUrl": "https://www.landed.jobs/jobs/fe7ab428-67df-45f1-9658-a5e17a2a20b1?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Afe7ab428-67df-45f1-9658-a5e17a2a20b1",
-    "location": "Long Beach, CA",
+    "dedupeKey": "job:9fbf408b-0ba5-4b35-9f48-a62c90cb62aa",
+    "companyId": "company_881227e3e82cb2d51184b62f05edf2ef",
+    "company": "Foundation Medicine",
+    "companyDomain": "foundationmedicine.com",
+    "role": "Software Engineer III",
+    "applyUrl": "https://www.landed.jobs/jobs/9fbf408b-0ba5-4b35-9f48-a62c90cb62aa?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A9fbf408b-0ba5-4b35-9f48-a62c90cb62aa",
+    "location": "Boston, MA",
     "locations": [
-      "Long Beach, CA"
+      "Boston, MA"
     ],
-    "remote": "",
+    "remote": "hybrid",
     "region": "us",
     "family": "software_engineering",
     "level": "senior",
     "skills": [
-      "AWS",
-      "Azure"
+      "Amazon Web Services",
+      "Salesforce",
+      "NodeJS",
+      "Java",
+      "C#",
+      "ReactJs",
+      "CI/CD"
     ],
-    "posted": "2026-12-21T23:45:38.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
+    "posted": "2026-12-26T15:49:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:81593fe5-32b8-4b54-bf7e-9288fed6a1aa",
-    "companyId": "company_5e71c745e9b173cdc74762fae31f70b1",
-    "company": "Akamai Technologies",
-    "companyDomain": "akamai.com",
-    "role": "Principal Software Engineer (Kubernetes Provisioning)",
-    "applyUrl": "https://www.landed.jobs/jobs/81593fe5-32b8-4b54-bf7e-9288fed6a1aa?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A81593fe5-32b8-4b54-bf7e-9288fed6a1aa",
+    "dedupeKey": "job:5ccd40a8-eb46-48fd-a6f4-89ded67e4bbe",
+    "companyId": "company_29575fcec5dd61a74015b0b8efbf2c44",
+    "company": "Cimcor, Inc.",
+    "companyDomain": "cimcor.com",
+    "role": "Backend C/C++ Software Engineer - Merrillville, IN",
+    "applyUrl": "https://www.landed.jobs/jobs/5ccd40a8-eb46-48fd-a6f4-89ded67e4bbe?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A5ccd40a8-eb46-48fd-a6f4-89ded67e4bbe",
+    "location": "Merrillville, IN",
+    "locations": [
+      "Merrillville, IN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "C++",
+      "SQL",
+      "JavaScript",
+      "Go",
+      "REST APIs"
+    ],
+    "posted": "2026-12-26T12:01:21.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bdf3ba88-f68f-4175-9bda-84afd54f038a",
+    "companyId": "company_6a7e812bdf6bc0122b85ff2ec33328ae",
+    "company": "Yudrio, Inc",
+    "companyDomain": "yudrio.com",
+    "role": "Salesforce Technical Architect (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/bdf3ba88-f68f-4175-9bda-84afd54f038a?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Abdf3ba88-f68f-4175-9bda-84afd54f038a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Leesburg, VA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Salesforce Service Cloud",
+      "Salesforce Experience Cloud / Community Cloud",
+      "Apex",
+      "Lightning Web Components",
+      "Flows",
+      "validation rules",
+      "custom objects",
+      "reports, dashboards",
+      "CI/CD and Salesforce DevOps tools such as Copado"
+    ],
+    "posted": "2026-12-26T02:09:56.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:068468a9-e5cc-427d-bda5-0441c9fa1aa4",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "ServiceNow Sr Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/068468a9-e5cc-427d-bda5-0441c9fa1aa4?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A068468a9-e5cc-427d-bda5-0441c9fa1aa4",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "prompt engineering"
+    ],
+    "posted": "2026-12-26T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2574e579-ba64-41d1-8813-a91f277eaaea",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "F-35 Senior Systems Analyst | Active Secret clearance",
+    "applyUrl": "https://www.landed.jobs/jobs/2574e579-ba64-41d1-8813-a91f277eaaea?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2574e579-ba64-41d1-8813-a91f277eaaea",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -7118,18 +7411,150 @@
     "remote": "remote",
     "region": "remote",
     "family": "software_engineering",
-    "level": "principal",
-    "skills": [
-      "Kubernetes",
-      "Python",
-      "Go"
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-26T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a304eff6-0df8-4fe6-9d0b-bf053e165ef2",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Quality Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/a304eff6-0df8-4fe6-9d0b-bf053e165ef2?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Aa304eff6-0df8-4fe6-9d0b-bf053e165ef2",
+    "location": "US",
+    "locations": [
+      "US"
     ],
-    "posted": "2026-12-21T23:29:21.000Z",
-    "companyTier": "B",
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-26T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:91552cca-46d1-4be7-99bb-05a0e6832e80",
+    "companyId": "company_a0f45038ca7bb9323d9198bf774ee67a",
+    "company": "River AI",
+    "companyDomain": "river.ai",
+    "role": "Infrastructure Engineer, Hardware",
+    "applyUrl": "https://www.landed.jobs/jobs/91552cca-46d1-4be7-99bb-05a0e6832e80?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A91552cca-46d1-4be7-99bb-05a0e6832e80",
+    "location": "Palo Alto, CA · Austin, TX",
+    "locations": [
+      "Palo Alto, CA",
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "CI/CD",
+      "observability",
+      "AI agents"
+    ],
+    "posted": "2026-12-25T16:25:40.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$15.1B valuation",
-      "Public"
+      "Series A"
     ]
+  },
+  {
+    "dedupeKey": "job:43f9aa42-1cab-4152-8450-d5ce19f0379e",
+    "companyId": "company_af62d4efeca46f69e55dd536a9dfa0d8",
+    "company": "Elph",
+    "companyDomain": "elph.com",
+    "role": "Senior Developer Experience Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/43f9aa42-1cab-4152-8450-d5ce19f0379e?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A43f9aa42-1cab-4152-8450-d5ce19f0379e",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "CI",
+      "testing",
+      "repository workflows",
+      "developer productivity",
+      "cloud or remote development environments",
+      "coding-agent control planes",
+      "secure execution sandboxes",
+      "agentic code review system",
+      "agent tools",
+      "skills",
+      "context systems",
+      "orchestration"
+    ],
+    "posted": "2026-12-25T16:11:41.651Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:88ed625c-e6f1-434c-b72f-36b22eee18b0",
+    "companyId": "company_af62d4efeca46f69e55dd536a9dfa0d8",
+    "company": "Elph",
+    "companyDomain": "elph.com",
+    "role": "Senior Agent Harness Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/88ed625c-e6f1-434c-b72f-36b22eee18b0?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A88ed625c-e6f1-434c-b72f-36b22eee18b0",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "CI",
+      "testing",
+      "repository workflows",
+      "developer productivity",
+      "cloud or remote development environments",
+      "coding-agent control planes",
+      "secure execution sandboxes",
+      "agentic code review system",
+      "agent tools",
+      "skills",
+      "context systems",
+      "orchestration"
+    ],
+    "posted": "2026-12-25T16:11:09.226Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:0e42970a-91e4-46b6-9ecd-47f71a92638c",
+    "companyId": "company_29575fcec5dd61a74015b0b8efbf2c44",
+    "company": "Cimcor, Inc.",
+    "companyDomain": "cimcor.com",
+    "role": "Software Quality Assurance Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0e42970a-91e4-46b6-9ecd-47f71a92638c?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A0e42970a-91e4-46b6-9ecd-47f71a92638c",
+    "location": "Merrillville, IN",
+    "locations": [
+      "Merrillville, IN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-25T05:52:24.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:1be3de7d-c560-497c-8d21-be2c7561091d",
@@ -7161,6 +7586,71 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:272a4583-7398-4182-adf1-ca70dccc895d",
+    "companyId": "company_2aaba68f054d4d6ada7f498bdb22c534",
+    "company": "International Rescue Committee",
+    "companyDomain": "rescue.org",
+    "role": "Job Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/272a4583-7398-4182-adf1-ca70dccc895d?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A272a4583-7398-4182-adf1-ca70dccc895d",
+    "location": "Dallas, TX",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-25T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:82a66fae-b8d2-47fd-96cc-6a75e275bbc2",
+    "companyId": "company_9d19c1a5250aabdd9d9ffee1709ed18f",
+    "company": "Duck Creek Technologies",
+    "companyDomain": "duckcreek.com",
+    "role": "Senior Director, Software Architecture",
+    "applyUrl": "https://www.landed.jobs/jobs/82a66fae-b8d2-47fd-96cc-6a75e275bbc2?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A82a66fae-b8d2-47fd-96cc-6a75e275bbc2",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-25T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$2.6B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a451e40f-212a-41cf-9fe9-bd336a0d304e",
+    "companyId": "company_dc223370dee62eb010132f4ab2172512",
+    "company": "Alcon",
+    "companyDomain": "alcon.com",
+    "role": "Director, Salesforce",
+    "applyUrl": "https://www.landed.jobs/jobs/a451e40f-212a-41cf-9fe9-bd336a0d304e?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Aa451e40f-212a-41cf-9fe9-bd336a0d304e",
+    "location": "Fort Worth, TX",
+    "locations": [
+      "Fort Worth, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "director",
+    "skills": [
+      "go",
+      "Salesforce"
+    ],
+    "posted": "2026-12-25T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:d1fef126-1fa9-4653-8f1f-0b99c3dcc62d",
     "companyId": "company_1963233617ef0f1b4d89431380b2f990",
     "company": "Cantor Fitzgerald",
@@ -7179,39 +7669,6 @@
     "posted": "2026-12-24T23:04:26.000Z",
     "companyTier": "U",
     "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d752a6bb-5753-4223-8297-e88caf82c692",
-    "companyId": "company_1a9cd2566a7a8d3cf158e4ab54f13588",
-    "company": "Zenity",
-    "companyDomain": "zenity.io",
-    "role": "Sr. Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d752a6bb-5753-4223-8297-e88caf82c692?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Ad752a6bb-5753-4223-8297-e88caf82c692",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "C#",
-      "Java",
-      "Go",
-      "TypeScript",
-      "JavaScript",
-      "AWS",
-      "Azure",
-      "GCP",
-      "AI coding agents"
-    ],
-    "posted": "2026-12-24T23:00:08.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
   },
   {
     "dedupeKey": "job:a2fbd43e-bd46-459d-8d51-734e432a12f4",
@@ -7262,56 +7719,6 @@
     "level": "director",
     "skills": [],
     "posted": "2026-12-24T22:04:19.134Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:86c81a72-91f4-48f9-9749-7c76facffae3",
-    "companyId": "company_78becac87972a419b0581e058c750a98",
-    "company": "VESSL AI",
-    "companyDomain": "vessl.ai",
-    "role": "Backend Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/86c81a72-91f4-48f9-9749-7c76facffae3?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A86c81a72-91f4-48f9-9749-7c76facffae3",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Kubernetes",
-      "LLM",
-      "fine-tuning"
-    ],
-    "posted": "2026-12-24T21:32:27.057Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:5ccd40a8-eb46-48fd-a6f4-89ded67e4bbe",
-    "companyId": "company_29575fcec5dd61a74015b0b8efbf2c44",
-    "company": "Cimcor, Inc.",
-    "companyDomain": "cimcor.com",
-    "role": "Backend C/C++ Software Engineer - Merrillville, IN",
-    "applyUrl": "https://www.landed.jobs/jobs/5ccd40a8-eb46-48fd-a6f4-89ded67e4bbe?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A5ccd40a8-eb46-48fd-a6f4-89ded67e4bbe",
-    "location": "Merrillville, IN",
-    "locations": [
-      "Merrillville, IN"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "C++",
-      "SQL",
-      "JavaScript",
-      "Go",
-      "REST APIs"
-    ],
-    "posted": "2026-12-24T20:48:36.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -7760,36 +8167,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:bdf3ba88-f68f-4175-9bda-84afd54f038a",
-    "companyId": "company_6a7e812bdf6bc0122b85ff2ec33328ae",
-    "company": "Yudrio, Inc",
-    "companyDomain": "yudrio.com",
-    "role": "Salesforce Technical Architect (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/bdf3ba88-f68f-4175-9bda-84afd54f038a?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3Abdf3ba88-f68f-4175-9bda-84afd54f038a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Leesburg, VA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Salesforce Service Cloud",
-      "Salesforce Experience Cloud / Community Cloud",
-      "Apex",
-      "Lightning Web Components",
-      "Flows",
-      "validation rules",
-      "custom objects",
-      "reports, dashboards",
-      "CI/CD and Salesforce DevOps tools such as Copado"
-    ],
-    "posted": "2026-12-24T10:41:13.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:3b94e9d7-8ed5-496f-80d3-05f83879a083",
     "companyId": "company_750cec8a85da8a85fd6de6a30a3684c8",
     "company": "Cummins",
@@ -7953,399 +8330,6 @@
       "ISO 27001"
     ],
     "posted": "2026-12-24T03:22:21.019Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:2afadc78-a5e9-41ce-bfe9-b7bace367d99",
-    "companyId": "company_fd11e111a2fd818ca7127edb9911b1eb",
-    "company": "Unicon Systems",
-    "companyDomain": "uniconsys.com",
-    "role": "React Native Lead / Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/2afadc78-a5e9-41ce-bfe9-b7bace367d99?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2afadc78-a5e9-41ce-bfe9-b7bace367d99",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Tampa, FL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "React",
-      "React Native",
-      "TypeScript",
-      "JavaScript",
-      "CI/CD"
-    ],
-    "posted": "2026-12-24T03:18:10.530Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:86286daa-360c-4863-8b04-e57664b0d816",
-    "companyId": "company_73b7cab9513a3b3a58ad8d468e2f485b",
-    "company": "Select Minds",
-    "companyDomain": "selectmindsllc.com",
-    "role": "Senior Network Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/86286daa-360c-4863-8b04-e57664b0d816?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A86286daa-360c-4863-8b04-e57664b0d816",
-    "location": "Livonia, MI",
-    "locations": [
-      "Livonia, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-24T03:03:03.360Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:35545e15-2aaa-4348-8390-561808151d5e",
-    "companyId": "company_91d0621c782624943b0a561dcba031ed",
-    "company": "Trupanion",
-    "companyDomain": "trupanion.com",
-    "role": "Senior Platform Engineer - Microsoft",
-    "applyUrl": "https://www.landed.jobs/jobs/35545e15-2aaa-4348-8390-561808151d5e?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A35545e15-2aaa-4348-8390-561808151d5e",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-24T00:55:18.706Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:022247c9-a3e6-463e-89bb-883adcd7155f",
-    "companyId": "company_4fce9651ef058659b348d8940c3a9754",
-    "company": "Gainwell Technologies LLC",
-    "companyDomain": "gainwelltechnologies.com",
-    "role": "C/Linux Programmer Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/022247c9-a3e6-463e-89bb-883adcd7155f?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A022247c9-a3e6-463e-89bb-883adcd7155f",
-    "location": "🌐 Remote (US)",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:050ca1d0-99f0-4409-a257-71bf4e513082",
-    "companyId": "company_4fce9651ef058659b348d8940c3a9754",
-    "company": "Gainwell Technologies LLC",
-    "companyDomain": "gainwelltechnologies.com",
-    "role": "Senior C/Unix Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/050ca1d0-99f0-4409-a257-71bf4e513082?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A050ca1d0-99f0-4409-a257-71bf4e513082",
-    "location": "🌐 Remote (US)",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0654ede7-6301-4192-a24f-ef0649f10444",
-    "companyId": "company_4fce9651ef058659b348d8940c3a9754",
-    "company": "Gainwell Technologies LLC",
-    "companyDomain": "gainwelltechnologies.com",
-    "role": "Senior Application Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/0654ede7-6301-4192-a24f-ef0649f10444?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A0654ede7-6301-4192-a24f-ef0649f10444",
-    "location": "🌐 Remote (US)",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0ad02090-eaf0-4826-9688-0fb951eccad9",
-    "companyId": "company_328e50436f0e3219450d20e30fd6e515",
-    "company": "NJM Insurance Group",
-    "companyDomain": "njm.com",
-    "role": "Cloud Infrastructure Developer, Senior",
-    "applyUrl": "https://www.landed.jobs/jobs/0ad02090-eaf0-4826-9688-0fb951eccad9?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A0ad02090-eaf0-4826-9688-0fb951eccad9",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Terraform",
-      "CI/CD",
-      "observability",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0d5d5ad4-e09d-432b-a640-afe33d1e37aa",
-    "companyId": "company_fd7faa830e845a3b3d1b3ef04c0ab46e",
-    "company": "EnduroSat",
-    "companyDomain": "endurosat.com",
-    "role": "IT Infrastructure Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/0d5d5ad4-e09d-432b-a640-afe33d1e37aa?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A0d5d5ad4-e09d-432b-a640-afe33d1e37aa",
-    "location": "Los Angeles, CA",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "infrastructure as code",
-      "Python",
-      "Kubernetes",
-      "Docker",
-      "CI/CD",
-      "AWS",
-      "LLMs",
-      "AI agents"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:0f506a6d-3fc5-4c09-a7c8-425df3f21d5f",
-    "companyId": "company_4fce9651ef058659b348d8940c3a9754",
-    "company": "Gainwell Technologies LLC",
-    "companyDomain": "gainwelltechnologies.com",
-    "role": "Sr. Batch Developer (Linux/C/SQL)",
-    "applyUrl": "https://www.landed.jobs/jobs/0f506a6d-3fc5-4c09-a7c8-425df3f21d5f?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A0f506a6d-3fc5-4c09-a7c8-425df3f21d5f",
-    "location": "🌐 Remote (US)",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0fd83b10-589f-407b-a4fb-0c4984c77966",
-    "companyId": "company_f85bb6c0029cff93fb9e247b016ee47c",
-    "company": "Aretum",
-    "companyDomain": "aretum.com",
-    "role": "Junior Software QA Tester - Contingent",
-    "applyUrl": "https://www.landed.jobs/jobs/0fd83b10-589f-407b-a4fb-0c4984c77966?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A0fd83b10-589f-407b-a4fb-0c4984c77966",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "McLean, VA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Python",
-      "Java",
-      "REST APIs"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:21ca4a44-a67b-4d72-b504-3d388aec5025",
-    "companyId": "company_4bfa20489573d8815717b3d9e7999707",
-    "company": "AT&T",
-    "companyDomain": "att.com",
-    "role": "Lead System Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/21ca4a44-a67b-4d72-b504-3d388aec5025?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A21ca4a44-a67b-4d72-b504-3d388aec5025",
-    "location": "Plano, TX",
-    "locations": [
-      "Plano, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "js",
-      "PHP",
-      "PostgreSQL",
-      "Azure",
-      "Continuous Delivery"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:245cad41-b490-498f-a77c-432ba8bd52a5",
-    "companyId": "company_adbfa650ef6055ad2940ecc5c3d5049f",
-    "company": "Sedgwick",
-    "companyDomain": "sedgwick.com",
-    "role": "IT Security Engineer III/AI App Tester",
-    "applyUrl": "https://www.landed.jobs/jobs/245cad41-b490-498f-a77c-432ba8bd52a5?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A245cad41-b490-498f-a77c-432ba8bd52a5",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Azure",
-      "CI/CD",
-      "AWS"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:2a1a730e-4b08-4310-90c1-04b324747c84",
-    "companyId": "company_4fce9651ef058659b348d8940c3a9754",
-    "company": "Gainwell Technologies LLC",
-    "companyDomain": "gainwelltechnologies.com",
-    "role": "Senior Application DevOps Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2a1a730e-4b08-4310-90c1-04b324747c84?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2a1a730e-4b08-4310-90c1-04b324747c84",
-    "location": "🌐 Remote (US)",
-    "locations": [],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Java",
-      "C++",
-      "C#",
-      "distributed systems",
-      "SQL"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:2bc3709e-777f-4ffa-93ed-69b92e3bde0b",
-    "companyId": "company_28d5feddd42b15faef1edf19e57822d9",
-    "company": "AERMOR",
-    "companyDomain": "aermor.com",
-    "role": "Network Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/2bc3709e-777f-4ffa-93ed-69b92e3bde0b?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A2bc3709e-777f-4ffa-93ed-69b92e3bde0b",
-    "location": "Suffolk, VA",
-    "locations": [
-      "Suffolk, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3cd75e21-c49f-4fc4-9086-73b04c9f4db1",
-    "companyId": "company_de1cb64a16206ca666de254721d2589b",
-    "company": "Visionist",
-    "companyDomain": "visionistinc.com",
-    "role": "Cloud Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/3cd75e21-c49f-4fc4-9086-73b04c9f4db1?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A3cd75e21-c49f-4fc4-9086-73b04c9f4db1",
-    "location": "Columbia, MD · Laurel, MD",
-    "locations": [
-      "Columbia, MD",
-      "Laurel, MD"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "TS",
-      "Java",
-      "Kotlin",
-      "SQL",
-      "Mongo",
-      "React"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:40751a7c-0bb6-49a7-b8dc-729612e23d1e",
-    "companyId": "company_f85bb6c0029cff93fb9e247b016ee47c",
-    "company": "Aretum",
-    "companyDomain": "aretum.com",
-    "role": "Senior Software QA Tester - Contingent",
-    "applyUrl": "https://www.landed.jobs/jobs/40751a7c-0bb6-49a7-b8dc-729612e23d1e?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A40751a7c-0bb6-49a7-b8dc-729612e23d1e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "McLean, VA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Java"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:41d9afd9-fb54-46f3-8760-d27bb77f326b",
-    "companyId": "company_eb46fe7b13e0275685d11d1945299981",
-    "company": "Conduent",
-    "companyDomain": "conduent.com",
-    "role": "Senior Engineering Manager – Enterprise Integration & Healthcare Platforms",
-    "applyUrl": "https://www.landed.jobs/jobs/41d9afd9-fb54-46f3-8760-d27bb77f326b?utm_source=github&utm_medium=referral&utm_campaign=github-software-engineer-jobs&utm_content=job%3A41d9afd9-fb54-46f3-8760-d27bb77f326b",
-    "location": "Atlanta, GA",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "observability"
-    ],
-    "posted": "2026-12-24T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   }
